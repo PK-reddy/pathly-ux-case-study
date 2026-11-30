@@ -1,6 +1,3 @@
-# pathly-ux-case-study
-A UX case study on how students and graduates can turn a career goal into a personalised learning path. Includes user research, Figma prototypes, and usability findings.
-
 # Pathly | From career goal to learning path
 
 Pathly is a UX design project for students and recent graduates who know which job they want but are unsure what to study next. The prototype lets a learner choose a target role, such as Data Analyst or UX Designer, arrange courses from different providers into a sequence, and set a pace that fits around classes or part-time work.
